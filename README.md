@@ -7,12 +7,13 @@ Daiktų saugojimo Šiauliuose (Daukanto g. 4) statinis tinklapis [saugok.sutura.
 - `LT/index.html`: nukreipimas iš senojo adreso `/LT` į pradinį puslapį.
 - `404.html`: klaidos puslapis. Adresus mažosiomis raidėmis (`/en`, `/ru`, `/lt`) nukreipia į teisingus.
 - `css/style.css`: stiliai.
+- `js/analytics.js`: Google Analytics (GA4) ir slapukų sutikimo juosta. Kol lankytojas nesutiko, Analytics veikia be slapukų; pasirinkimą galima pakeisti nuoroda poraštėje.
 - `img/`: logotipas (naudojamas ir kaip piktograma).
 - `robots.txt`, `sitemap.xml`: paieškos sistemoms.
 - `.nojekyll`: išjungia Jekyll, failai atiduodami tokie, kokie yra.
 
 Diegimas: kiekvienas `push` į šaką `main` automatiškai atnaujina tinklapį (GitHub Pages, „Deploy from a branch“, `main`, šakninis katalogas). Kompiliavimo žingsnio nėra.
 
-Keičiant tekstą ar kainas reikia pakeisti visus tris kalbų failus. Keičiant CSS reikia padidinti versijos numerį nuorodoje `css/style.css?v=1` visuose HTML failuose.
+Keičiant tekstą ar kainas reikia pakeisti visus tris kalbų failus. Keičiant CSS ar `js/analytics.js` reikia padidinti versijos numerį nuorodoje (`css/style.css?v=2`, `js/analytics.js?v=1`) visuose HTML failuose.
 
-Peržiūra kompiuteryje: atidaryti `index.html` naršyklėje.
+Peržiūra kompiuteryje: atidaryti `index.html` naršyklėje. Sutikimo juosta ir Analytics veikia tik per serverį, pvz. `python -m http.server --directory .`.

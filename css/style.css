@@ -234,6 +234,62 @@ a:hover {
   margin: 0;
 }
 
+.footer__link {
+  margin-top: 0.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+/* Slapukų sutikimo juosta (kuria js/analytics.js) */
+.consent {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 20;
+  width: calc(100% - 2rem);
+  max-width: 24rem;
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.consent p {
+  margin: 0;
+}
+
+.consent__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+/* Abu mygtukai vienodi: atsisakyti turi būti taip pat lengva kaip sutikti. */
+.consent__btn {
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--charcoal);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.consent__btn:hover,
+.consent__btn:focus-visible {
+  background: var(--page);
+}
+
 /* 404 puslapis */
 .notfound {
   text-align: center;
