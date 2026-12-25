@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://saugok.sutura.lt/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://saugok.sutura.lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saugok.sutura.lt/EN/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://saugok.sutura.lt/RU/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saugok.sutura.lt/"/>
+  </url>
+  <url>
+    <loc>https://saugok.sutura.lt/EN/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://saugok.sutura.lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saugok.sutura.lt/EN/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://saugok.sutura.lt/RU/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saugok.sutura.lt/"/>
+  </url>
+  <url>
+    <loc>https://saugok.sutura.lt/RU/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://saugok.sutura.lt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saugok.sutura.lt/EN/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://saugok.sutura.lt/RU/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saugok.sutura.lt/"/>
+  </url>
+</urlset>
