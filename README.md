@@ -8,7 +8,7 @@ Daiktų saugojimo Šiauliuose (Daukanto g. 4) statinis tinklapis [saugok.sutura.
 - `404.html`: klaidos puslapis. Adresus mažosiomis raidėmis (`/en`, `/ru`, `/lt`) nukreipia į teisingus.
 - `css/style.css`: stiliai.
 - `js/analytics.js`: Google Analytics (GA4) ir slapukų sutikimo juosta. Kol lankytojas nesutiko, Analytics veikia be slapukų; pasirinkimą galima pakeisti nuoroda poraštėje.
-- `img/`: logotipas (naudojamas ir kaip piktograma).
+- `img/`: logotipas (`logo-96.png`, `logo-192.png`, naudojamas ir kaip piktograma), dalijimosi paveikslėliai (`og-lt.png`, `og-en.png`, `og-ru.png`, 1200 × 630) ir `apple-touch-icon.png`. Paveikslėliai sugeneruoti skriptu, rankomis neredaguojami.
 - `robots.txt`, `sitemap.xml`: paieškos sistemoms.
 - `.nojekyll`: išjungia Jekyll, failai atiduodami tokie, kokie yra.
 
