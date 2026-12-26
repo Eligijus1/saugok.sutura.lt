@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daiktų saugojimas Šiauliuose – nuo 9 € / mėn. už padėklą</title>
   <meta name="description" content="Daiktų saugojimas Šiauliuose, Daukanto g. 4. Nuo 9 € per mėnesį už padėklą, saugome nuo 1 mėnesio. Šildomos patalpos su signalizacija. Tel. +370 656 17690.">
-  <meta name="theme-color" content="#4f474e">
+  <meta name="theme-color" content="#1b1712">
   <meta name="msvalidate.01" content="039E538A513F04D48F69BDF06C8399C7">
 
   <link rel="canonical" href="https://saugok.sutura.lt/">
@@ -33,8 +33,9 @@
   <link rel="icon" href="img/logo-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="img/logo-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
   <script src="js/analytics.js?v=2" defer></script>
+  <script src="js/site.js?v=1" defer></script>
 
   <script type="application/ld+json">
   {
@@ -65,59 +66,142 @@
   <a class="skip" href="#turinys">Pereiti prie turinio</a>
 
   <div class="topbar">
-    <a class="brand" href="./"><img src="img/logo-96.png" width="36" height="36" alt="">Daiktų saugojimas</a>
+    <a class="brand" href="./"><img src="img/logo-96.png" width="36" height="36" alt=""><span>Daiktų saugojimas</span></a>
     <nav class="langs" aria-label="Kalba">
       <a href="./" lang="lt" hreflang="lt" aria-current="page" title="Lietuvių">LT</a>
       <a href="EN/" lang="en" hreflang="en" title="English">EN</a>
       <a href="RU/" lang="ru" hreflang="ru" title="Русский">RU</a>
       <a href="UA/" lang="uk" hreflang="uk" title="Українська">UA</a>
     </nav>
+    <a class="topcall" href="tel:+37065617690" aria-label="Skambinti +370 656 17690"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>+370 656 17690</span></a>
   </div>
 
   <header class="hero">
-    <h1 class="hero__title">Daiktų saugojimas Šiauliuose</h1>
-    <p class="hero__sub">Nuo 9 € / mėn. už padėklą · Daukanto g. 4</p>
+    <div class="hero__in">
+      <div>
+        <p class="hero__addr">Daukanto g. 4, Šiauliai</p>
+        <h1 class="hero__title">Daiktų saugojimas Šiauliuose</h1>
+        <p class="hero__price">Nuo <strong>9 €</strong> / mėn. už padėklą</p>
+        <p class="hero__cta">
+          <a class="btn" href="tel:+37065617690"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Skambinti +370&nbsp;656&nbsp;17690</a>
+          <a class="more" href="#kainos">Kainos</a>
+        </p>
+      </div>
+      <img class="hero__art" src="img/pallet-lt.svg" width="470" height="662" alt="Europadėklas su dėžėmis, padangomis ir lagaminu. Dydis 800 × 1200 mm, aukštis iki 2 m, svoris iki 400 kg.">
+    </div>
   </header>
 
-  <p class="call"><a href="tel:+37065617690">Skambinti +370 656 17690</a></p>
+  <div class="tape" aria-hidden="true"></div>
 
-  <main class="content" id="turinys">
-    <h2 id="kainos">Kainos</h2>
-    <ul>
-      <li><strong>Standartinis europadėklas</strong> (800 × 1200 mm) – <strong>9 € / mėn.</strong></li>
-      <li><strong>Nestandartinis padėklas</strong> (iki 2 m ilgio – motociklams, baldams) – <strong>18 € / mėn.</strong></li>
-      <li>Padėklo apvyniojimas skaidria plėvele (vienkartinis) – <strong>4 €</strong></li>
-      <li>Kartoninė dėžė 56 × 37 × 38 cm – <strong>2,5 €</strong></li>
-    </ul>
-    <p>Saugome nuo 1 mėnesio.</p>
+  <main id="turinys">
+    <section class="sec">
+      <h2 id="kainos">Kainos</h2>
+      <div>
+        <div class="labels">
+          <div class="label">
+            <div class="label__head">
+              <div>
+                <p class="label__name">Standartinis europadėklas</p>
+                <p class="label__spec">800 × 1200 mm</p>
+              </div>
+              <span class="label__bars" aria-hidden="true"></span>
+            </div>
+            <p class="label__price"><strong>9 €</strong> / mėn.</p>
+          </div>
+          <div class="label">
+            <div class="label__head">
+              <div>
+                <p class="label__name">Nestandartinis padėklas</p>
+                <p class="label__spec">iki 2 m ilgio – motociklams, baldams</p>
+              </div>
+              <span class="label__bars" aria-hidden="true"></span>
+            </div>
+            <p class="label__price"><strong>18 €</strong> / mėn.</p>
+          </div>
+        </div>
+        <ul class="extras">
+          <li><span>Padėklo apvyniojimas skaidria plėvele (vienkartinis)</span> <strong>4 €</strong></li>
+          <li><span>Kartoninė dėžė 56 × 37 × 38 cm</span> <strong>2,5 €</strong></li>
+        </ul>
+        <p class="stamp">Saugome nuo 1 mėnesio.</p>
 
-    <h2 id="kas-tilps">Kas tilps ant padėklo</h2>
-    <ul>
-      <li>Europadėklo dydis – 800 × 1200 mm</li>
-      <li>Bendras krovinio aukštis – iki 2 m</li>
-      <li>Bendras svoris – iki 400 kg</li>
-      <li>Didesniems daiktams – nestandartiniai padėklai iki 2 m ilgio</li>
-    </ul>
+        <!-- Skaičiuoklė: kainos imamos iš data-p1 (europadėklas) ir data-p2 (nestandartinis). Rodo js/site.js. -->
+        <form class="calc" data-p1="9" data-p2="18" data-cur="{n} €" hidden>
+          <p class="calc__title">Skaičiuoklė</p>
+          <div class="calc__fields">
+            <div>
+              <label for="calc-n1">Europadėklai</label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Mažiau">−</button>
+                <input id="calc-n1" name="n1" type="number" inputmode="numeric" min="0" max="99" value="2">
+                <button type="button" data-step="1" aria-label="Daugiau">+</button>
+              </div>
+            </div>
+            <div>
+              <label for="calc-n2">Nestandartiniai padėklai</label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Mažiau">−</button>
+                <input id="calc-n2" name="n2" type="number" inputmode="numeric" min="0" max="99" value="0">
+                <button type="button" data-step="1" aria-label="Daugiau">+</button>
+              </div>
+            </div>
+            <div>
+              <label for="calc-months">Mėnesiai</label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Mažiau">−</button>
+                <input id="calc-months" name="months" type="number" inputmode="numeric" min="1" max="120" value="3">
+                <button type="button" data-step="1" aria-label="Daugiau">+</button>
+              </div>
+            </div>
+          </div>
+          <p class="calc__out" aria-live="polite"><span><b data-out="month">18 €</b> / mėn.</span> <span>Iš viso: <b data-out="total">54 €</b></span></p>
+        </form>
+      </div>
+    </section>
 
-    <h2 id="saugumas">Saugumas</h2>
-    <ul>
-      <li>Patalpos pastato trečiame aukšte, daiktai keliami krovininiu liftu</li>
-      <li>Šildoma ir vėdinama</li>
-      <li>Įrengta signalizacija</li>
-      <li>Į patalpas patenka tik aptarnaujantis personalas</li>
-    </ul>
+    <section class="sec">
+      <h2 id="kas-tilps">Kas tilps ant padėklo</h2>
+      <div>
+        <dl class="specs">
+          <div><dt>Europadėklo dydis</dt><dd>800 × 1200 mm</dd></div>
+          <div><dt>Bendras krovinio aukštis</dt><dd>iki 2 m</dd></div>
+          <div><dt>Bendras svoris</dt><dd>iki 400 kg</dd></div>
+        </dl>
+        <p class="note">Didesniems daiktams – nestandartiniai padėklai iki 2 m ilgio</p>
+      </div>
+    </section>
 
-    <h2 id="kaip-veikia">Kaip tai veikia</h2>
-    <ol>
-      <li>Paskambinkite ir suderinkite atvežimo laiką.</li>
-      <li>Atvežkite daiktus į Daukanto g. 4, Šiauliai.</li>
-      <li>Sukrausime juos ant padėklo ir saugosime tiek, kiek reikia (nuo 1 mėn.).</li>
-    </ol>
+    <section class="sec">
+      <h2 id="saugumas">Saugumas</h2>
+      <ul class="marks">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 34V12M9 19l7-7 7 7M32 34V12M25 19l7-7 7 7M8 40h32"/></svg><span>Patalpos pastato trečiame aukšte, daiktai keliami krovininiu liftu</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 27a15 15 0 0 1 30 0ZM24 27v12a3.5 3.5 0 0 1-7 0M14 4v4M24 2v4M34 4v4"/></svg><span>Šildoma ir vėdinama</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 34V23a10 10 0 0 1 20 0v11M9 34h30M21 39a3 3 0 0 0 6 0M24 9v4M7 17a19 19 0 0 1 4-8M41 17a19 19 0 0 0-4-8"/></svg><span>Įrengta signalizacija</span></li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="15" cy="24" r="8"/><path d="M23 24h19M36 24v7M42 24v5"/></svg><span>Į patalpas patenka tik aptarnaujantis personalas</span></li>
+      </ul>
+    </section>
 
-    <h2 id="kontaktai">Kontaktai</h2>
-    <p>Telefonas: <strong><a href="tel:+37065617690">+370 656 17690</a></strong> (Antanas)</p>
-    <p>Adresas: Daukanto g. 4, Šiauliai</p>
-    <p class="about">Daiktų saugojimo paslaugą teikia UAB „Sutura“. Įmonė taip pat siuva specializuotus rūbus ir nuomoja patalpas: <a href="https://www.sutura.lt/" hreflang="lt">www.sutura.lt</a></p>
+    <div class="band">
+      <section class="sec">
+        <h2 id="kaip-veikia">Kaip tai veikia</h2>
+        <ol class="steps">
+          <li><span>Paskambinkite ir suderinkite atvežimo laiką.</span></li>
+          <li><span>Atvežkite daiktus į Daukanto g. 4, Šiauliai.</span></li>
+          <li><span>Sukrausime juos ant padėklo ir saugosime tiek, kiek reikia (nuo 1 mėn.).</span></li>
+        </ol>
+      </section>
+    </div>
+
+    <div class="band band--signal">
+      <section class="sec">
+        <h2 id="kontaktai">Kontaktai</h2>
+        <div>
+          <p class="contact__tel"><span class="key">Telefonas</span> <a href="tel:+37065617690">+370 656 17690</a> <span class="contact__who">(Antanas)</span></p>
+          <p class="contact__addr"><span class="key">Adresas</span> Daukanto g. 4, Šiauliai <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=S.+Daukanto+g.+4%2C+%C5%A0iauliai" rel="noopener">Rodyti žemėlapyje</a></p>
+          <p class="about">Daiktų saugojimo paslaugą teikia UAB „Sutura“. Įmonė taip pat siuva specializuotus rūbus ir nuomoja patalpas: <a href="https://www.sutura.lt/" hreflang="lt">www.sutura.lt</a></p>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="footer">
