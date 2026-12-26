@@ -3,7 +3,7 @@
 Daiktų saugojimo Šiauliuose (Daukanto g. 4) statinis tinklapis [saugok.sutura.lt](https://saugok.sutura.lt), talpinamas GitHub Pages.
 
 - `index.html`: pradinis puslapis lietuvių kalba.
-- `EN/index.html`, `RU/index.html`: tas pats puslapis anglų ir rusų kalbomis. Katalogų pavadinimai didžiosiomis raidėmis, kad veiktų senosios nuorodos `/EN` ir `/RU`.
+- `EN/index.html`, `RU/index.html`, `UA/index.html`: tas pats puslapis anglų, rusų ir ukrainiečių kalbomis. Katalogų pavadinimai didžiosiomis raidėmis, kad veiktų senosios nuorodos `/EN` ir `/RU`. Ukrainietiško puslapio kalbos kodas yra `uk`, katalogas `UA/`.
 - `LT/index.html`: nukreipimas iš senojo adreso `/LT` į pradinį puslapį.
 - `404.html`: klaidos puslapis. Adresus mažosiomis raidėmis (`/en`, `/ru`, `/lt`) nukreipia į teisingus.
 - `css/style.css`: stiliai.
