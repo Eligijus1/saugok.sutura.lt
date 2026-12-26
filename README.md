@@ -14,6 +14,6 @@ Daiktų saugojimo Šiauliuose (Daukanto g. 4) statinis tinklapis [saugok.sutura.
 
 Diegimas: kiekvienas `push` į šaką `main` automatiškai atnaujina tinklapį (GitHub Pages, „Deploy from a branch“, `main`, šakninis katalogas). Kompiliavimo žingsnio nėra.
 
-Keičiant tekstą ar kainas reikia pakeisti visus tris kalbų failus. Keičiant CSS ar `js/analytics.js` reikia padidinti versijos numerį nuorodoje (`css/style.css?v=2`, `js/analytics.js?v=1`) visuose HTML failuose.
+Keičiant tekstą ar kainas reikia pakeisti visus tris kalbų failus. Keičiant CSS ar `js/analytics.js` reikia padidinti versijos numerį nuorodoje (`css/style.css?v=3`, `js/analytics.js?v=1`) visuose HTML failuose.
 
 Peržiūra kompiuteryje: atidaryti `index.html` naršyklėje. Sutikimo juosta ir Analytics veikia tik per serverį, pvz. `python -m http.server --directory .`.

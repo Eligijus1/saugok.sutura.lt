@@ -222,12 +222,24 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Nuoroda į pagrindinį įmonės tinklapį www.sutura.lt */
+.content .about {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #dcddd6;
+  color: var(--muted);
+}
+
 /* Poraštė */
 .footer {
   padding: 1.1rem 1.5rem 1.5rem;
   color: var(--muted);
   font-size: 0.85rem;
   text-align: center;
+}
+
+.footer a {
+  color: inherit;
 }
 
 .footer p {
